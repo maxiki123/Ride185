@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 夜间：深蓝底，浅蓝色强调。 -->
+<resources>
+    <color name="bg">#081322</color>
+    <color name="card">#F7102035</color>
+    <color name="surface">#F5142842</color>
+    <color name="stroke">#304E70</color>
+    <color name="cell">#192F4A</color>
+    <color name="text">#ECEEF2</color>
+    <color name="text2">#B4BAC4</color>
+    <color name="muted">#ACC1DA</color>
+    <color name="accent">#89BFFF</color>
+    <color name="primary_start">#1964D9</color>
+    <color name="primary_end">#1051B9</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="track">#233D5A</color>
+    <color name="ghost">#192E48</color>
+    <color name="ghost_stroke">#375479</color>
+    <color name="divider">#29496B</color>
+    <color name="section">#94C5FF</color>
+    <color name="switch_thumb_off">#8A9099</color>
+    <color name="switch_track_off">#385574</color>
+    <color name="route">#FF56B2</color>
+</resources>

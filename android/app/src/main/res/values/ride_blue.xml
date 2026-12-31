@@ -1,0 +1,15 @@
+<resources>
+    <style name="RideBlue" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorAccent">@color/section</item>
+        <item name="android:colorAccent">@color/section</item>
+        <item name="colorControlActivated">@color/section</item>
+        <item name="alertDialogTheme">@style/RideBlueDialog</item>
+    </style>
+    <style name="RideBlueDialog" parent="Theme.AppCompat.DayNight.Dialog.Alert">
+        <item name="colorAccent">@color/section</item>
+        <item name="android:colorAccent">@color/section</item>
+        <item name="colorControlActivated">@color/section</item>
+        <item name="android:colorBackground">@color/card</item>
+        <item name="android:textColorPrimary">@color/text</item>
+    </style>
+</resources>

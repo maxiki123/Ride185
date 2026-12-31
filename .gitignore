@@ -1,0 +1,38 @@
+# Android and local signing
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+*.p12
+*.pem
+*.apk
+*.aab
+*.properties.local
+.env*
+secrets.*
+keystore.properties
+# ESP32 and generated fonts
+/out/
+*.bin
+*.BIN
+*.elf
+*.map
+*.hex
+firmware/PopkaWatch/bike_ink.h
+firmware/PopkaWatch/src/cjk_font.cpp
+wifi_net.h
+# Real rides, diagnostic exports, artwork
+*.log
+*.csv
+*.gpx
+!android/app/src/main/assets/demo225.gpx
+*.bhm
+*.part
+*.zip
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
